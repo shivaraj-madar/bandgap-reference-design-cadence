@@ -4,7 +4,7 @@ This project focuses on designing a Bandgap Reference (BGR) circuit capable of p
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 - Design and implement a stable 1.2V bandgap reference circuit
 - Utilize CTAT (V_BE) and PTAT (ΔV_BE) characteristics for temperature compensation
@@ -14,7 +14,7 @@ This project focuses on designing a Bandgap Reference (BGR) circuit capable of p
 
 ---
 
-## 📚 Background Theory
+##  Background Theory
 
 | Component | Behavior | Temperature Effect |
 |----------|----------|------------------|
@@ -26,7 +26,7 @@ By properly scaling and summing CTAT and PTAT voltages, we obtain a temperature-
 
 ---
 
-## 🏗️ Circuit Architecture Overview
+##  Circuit Architecture Overview
 
 - CTAT Generator:Uses BJT V_BE characteristics
 - PTAT Generator: Uses ΔV_BE between matched BJTs
@@ -36,7 +36,7 @@ By properly scaling and summing CTAT and PTAT voltages, we obtain a temperature-
 
 ---
 
-## 📌 Simulation Results
+##  Simulation Results
 
 | Parameter | Result |
 |---------|--------|
@@ -45,15 +45,15 @@ By properly scaling and summing CTAT and PTAT voltages, we obtain a temperature-
 | Temperature Range | -40°C to +125°C |
 | Output Stability | Nearly constant across temperature sweep |
 
-### ✅ Temperature Sweep Output
+###  Temperature Sweep Output
 Vref remains nearly constant across temperature variation.
 
-### ✅ PSRR Analysis
+###  PSRR Analysis
 Output shows stable operation even with supply noise fluctuations.
 
 ---
 
-## ✅ Applications
+## Applications
 
 - ADC & DAC reference voltage sources  
 - LDO Regulators  
@@ -63,21 +63,21 @@ Output shows stable operation even with supply noise fluctuations.
 
 ---
 
-## 🧩 Advantages
+##  Advantages
 
 - High temperature stability
 - Low power consumption
 - High reliability
 - Suitable for CMOS integration
 
-## ⚠️ Limitations
+##  Limitations
 
 - Requires precise matching of components
 - PSRR optimization can increase circuit complexity
 
 ---
 
-## 👨‍💻 Tools Used
+##  Tools Used
 
 | Tool | Purpose |
 |------|--------|
@@ -87,7 +87,7 @@ Output shows stable operation even with supply noise fluctuations.
 
 ---
 
-## 📎 References
+##  References
 
 1. S. Wang and X. Hu, “A Subthreshold CMOS Bandgap Reference for IoT Devices,” IEEE JSSC, 2021.
 2. Cadence Virtuoso ADE User Guide, 2022.
@@ -95,7 +95,7 @@ Output shows stable operation even with supply noise fluctuations.
 
 ---
 
-## 👤 Author
+##  Author
 
 Shivaraj Madar  
 Department of ECE, KLE Institute of Technology, Hubli  
