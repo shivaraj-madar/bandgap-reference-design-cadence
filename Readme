@@ -1,0 +1,103 @@
+# Bandgap Reference (BGR) Design using Cadence Virtuoso
+
+This project focuses on designing a **Bandgap Reference (BGR)** circuit capable of producing a **stable reference voltage (~1.2V)** that is independent of temperature, supply variations, and manufacturing process variations. The design was implemented and simulated using **Cadence Virtuoso** with **180 nm CMOS technology**.
+
+---
+
+## 🎯 Objectives
+
+- Design and implement a stable **1.2V bandgap reference circuit**
+- Utilize **CTAT (V_BE)** and **PTAT (ΔV_BE)** characteristics for temperature compensation
+- Achieve **low temperature coefficient** across **-40°C to +125°C**
+- Use **current mirrors** and **operational amplifier feedback** for precision control
+- Validate performance using **Cadence Virtuoso + Spectre simulator**
+
+---
+
+## 📚 Background Theory
+
+| Component | Behavior | Temperature Effect |
+|----------|----------|------------------|
+| **CTAT** | Derived from base-emitter voltage (V_BE) | Decreases with temperature |
+| **PTAT** | Derived from ΔV_BE between BJTs of different area ratios | Increases with temperature |
+
+By **properly scaling and summing** CTAT and PTAT voltages, we obtain a **temperature-independent reference voltage**:
+
+
+---
+
+## 🏗️ Circuit Architecture Overview
+
+- **CTAT Generator:** Uses BJT V_BE characteristics
+- **PTAT Generator:** Uses ΔV_BE between matched BJTs
+- **Current Mirror:** Ensures proper bias current scaling
+- **Operational Amplifier:** Maintains feedback and voltage stabilization
+- **Startup Circuit:** Ensures non-zero current state on power-up
+
+---
+
+## 📌 Simulation Results
+
+| Parameter | Result |
+|---------|--------|
+| Output Reference Voltage | ~1.2V |
+| Technology Node | 180 nm CMOS |
+| Temperature Range | -40°C to +125°C |
+| Output Stability | Nearly constant across temperature sweep |
+
+### ✅ Temperature Sweep Output
+Vref remains nearly constant across temperature variation.
+
+### ✅ PSRR Analysis
+Output shows stable operation even with supply noise fluctuations.
+
+---
+
+## ✅ Applications
+
+- ADC & DAC reference voltage sources  
+- LDO Regulators  
+- Power management ICs  
+- Sensor interface circuits  
+- RF communication circuits  
+
+---
+
+## 🧩 Advantages
+
+- High temperature stability
+- Low power consumption
+- High reliability
+- Suitable for CMOS integration
+
+## ⚠️ Limitations
+
+- Requires precise matching of components
+- PSRR optimization can increase circuit complexity
+
+---
+
+## 👨‍💻 Tools Used
+
+| Tool | Purpose |
+|------|--------|
+| Cadence Virtuoso | Schematic Design / Layout |
+| Spectre Simulator | Performance Analysis |
+| CMOS 180nm PDK | Technology Node |
+
+---
+
+## 📎 References
+
+1. S. Wang and X. Hu, *“A Subthreshold CMOS Bandgap Reference for IoT Devices,”* IEEE JSSC, 2021.
+2. Cadence Virtuoso ADE User Guide, 2022.
+3. GLOBALFOUNDRIES CMOS PDK Documentation, 2021–2023.
+
+---
+
+## 👤 Author
+
+**Shivaraj Madar**  
+Department of ECE, KLE Institute of Technology, Hubli  
+GitHub: https://github.com/shivaraj-madar
+
