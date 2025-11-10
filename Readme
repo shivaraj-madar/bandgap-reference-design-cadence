@@ -1,16 +1,16 @@
 # Bandgap Reference (BGR) Design using Cadence Virtuoso
 
-This project focuses on designing a **Bandgap Reference (BGR)** circuit capable of producing a **stable reference voltage (~1.2V)** that is independent of temperature, supply variations, and manufacturing process variations. The design was implemented and simulated using **Cadence Virtuoso** with **180 nm CMOS technology**.
+This project focuses on designing a Bandgap Reference (BGR) circuit capable of producing a stable reference voltage (~1.2V) that is independent of temperature, supply variations, and manufacturing process variations. The design was implemented and simulated using Cadence Virtuoso with 180 nm CMOS technology.
 
 ---
 
 ## 🎯 Objectives
 
-- Design and implement a stable **1.2V bandgap reference circuit**
-- Utilize **CTAT (V_BE)** and **PTAT (ΔV_BE)** characteristics for temperature compensation
-- Achieve **low temperature coefficient** across **-40°C to +125°C**
-- Use **current mirrors** and **operational amplifier feedback** for precision control
-- Validate performance using **Cadence Virtuoso + Spectre simulator**
+- Design and implement a stable 1.2V bandgap reference circuit
+- Utilize CTAT (V_BE) and PTAT (ΔV_BE) characteristics for temperature compensation
+- Achieve low temperature coefficient across -40°C to +125°C
+- Use current mirrors and operational amplifier feedback for precision control
+- Validate performance using Cadence Virtuoso + Spectre simulator
 
 ---
 
@@ -18,21 +18,21 @@ This project focuses on designing a **Bandgap Reference (BGR)** circuit capable 
 
 | Component | Behavior | Temperature Effect |
 |----------|----------|------------------|
-| **CTAT** | Derived from base-emitter voltage (V_BE) | Decreases with temperature |
-| **PTAT** | Derived from ΔV_BE between BJTs of different area ratios | Increases with temperature |
+| CTAT | Derived from base-emitter voltage (V_BE) | Decreases with temperature |
+| PTAT | Derived from ΔV_BE between BJTs of different area ratios | Increases with temperature |
 
-By **properly scaling and summing** CTAT and PTAT voltages, we obtain a **temperature-independent reference voltage**:
+By properly scaling and summing CTAT and PTAT voltages, we obtain a temperature-independent reference voltage:
 
 
 ---
 
 ## 🏗️ Circuit Architecture Overview
 
-- **CTAT Generator:** Uses BJT V_BE characteristics
-- **PTAT Generator:** Uses ΔV_BE between matched BJTs
-- **Current Mirror:** Ensures proper bias current scaling
-- **Operational Amplifier:** Maintains feedback and voltage stabilization
-- **Startup Circuit:** Ensures non-zero current state on power-up
+- CTAT Generator:Uses BJT V_BE characteristics
+- PTAT Generator: Uses ΔV_BE between matched BJTs
+- Current Mirror: Ensures proper bias current scaling
+- Operational Amplifier:Maintains feedback and voltage stabilization
+- Startup Circuit: Ensures non-zero current state on power-up
 
 ---
 
@@ -89,7 +89,7 @@ Output shows stable operation even with supply noise fluctuations.
 
 ## 📎 References
 
-1. S. Wang and X. Hu, *“A Subthreshold CMOS Bandgap Reference for IoT Devices,”* IEEE JSSC, 2021.
+1. S. Wang and X. Hu, “A Subthreshold CMOS Bandgap Reference for IoT Devices,” IEEE JSSC, 2021.
 2. Cadence Virtuoso ADE User Guide, 2022.
 3. GLOBALFOUNDRIES CMOS PDK Documentation, 2021–2023.
 
@@ -97,7 +97,7 @@ Output shows stable operation even with supply noise fluctuations.
 
 ## 👤 Author
 
-**Shivaraj Madar**  
+Shivaraj Madar  
 Department of ECE, KLE Institute of Technology, Hubli  
 GitHub: https://github.com/shivaraj-madar
 
